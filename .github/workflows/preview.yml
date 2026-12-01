@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: MusicMeasurer/shopping-app
-          ref: 49242d546006c4a1c00fb68e887aca772519d50c
+          ref: 435b3d9c49be9e6022630ecd43e027e7039484d4
           path: integration-source
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -36,6 +36,11 @@ jobs:
           VITE_ACCOUNT_DELETION: 'true'
           VITE_ACCOUNT_EMAIL_CODES: 'false'
           VITE_SYNC_DIAGNOSTICS: 'true'
+          VITE_SYNC_EVENTS: 'true'
+          VITE_LIST_INTENTS_V2: 'true'
+          VITE_CLOUD_LIST_SYMBOLS: 'true'
+          VITE_CLOUD_LIST_SORT: 'true'
+          VITE_CLOUD_LIST_EQUIVALENCE: 'true'
           VITE_SUPABASE_URL: https://gmrqeubhotjpmtwokfeq.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: sb_publishable_iN1Oxw6kkBK0eEjvFy3YZw_4wWpwRJ3
         run: |
