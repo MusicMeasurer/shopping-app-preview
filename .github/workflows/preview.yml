@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: MusicMeasurer/shopping-app
-          ref: 2e6080aa6d30f6c1a14fe9448bd570d9f60d1629
+          ref: 0f142d68c2cb60d170cc3277566c5f815ed02287
           path: integration-source
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -37,6 +37,7 @@ jobs:
           VITE_ACCOUNT_EMAIL_CODES: 'false'
           VITE_SYNC_DIAGNOSTICS: 'true'
           VITE_SYNC_EVENTS: 'true'
+          VITE_SC_ORDINARY_SYNC: 'true'
           VITE_LIST_INTENTS_V2: 'true'
           VITE_CLOUD_LIST_SYMBOLS: 'true'
           VITE_CLOUD_LIST_SORT: 'true'
