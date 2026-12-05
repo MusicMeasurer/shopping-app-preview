@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: MusicMeasurer/shopping-app
-          ref: bd881bdfec5ccf8266cf00e9b5e50b8d6495f464
+          ref: 463e9f12662c52f463f8db449f11cb414c962360
           path: integration-source
           persist-credentials: false
       - uses: actions/setup-node@v4
